@@ -1,8 +1,8 @@
-The Confluence plugin _Prometheus Exporter For Confluence_ exposes Confluence JVM and application metrics for pull by [Prometheus](https://prometheus.io/).
+The Bamboo plugin _Prometheus Exporter For Bamboo_ exposes Confluence JVM and application metrics for pull by [Prometheus](https://prometheus.io/).
 
 **Installation and upgrade:**
 
-Open Confluence's plug-in manager, and in the Find new add-ons section search for _Prometheus Exporter For Confluence_ and click Install. Alternatively, you can start from the Atlassian Marketplace page of [Prometheus Exporter For Confluence](https://marketplace.atlassian.com/plugins/ru.andreymarkelov.atlas.plugins.prom-confluence-exporter).
+Open Bamboo's plug-in manager, and in the Find new add-ons section search for _Prometheus Exporter For Bamboo_ and click Install. Alternatively, you can start from the Atlassian Marketplace page of [Prometheus Exporter For Bamboo](https://marketplace.atlassian.com/plugins/ru.andreymarkelov.atlas.plugins.prom-bamboo-exporter).
 
 **Usage:**
 
