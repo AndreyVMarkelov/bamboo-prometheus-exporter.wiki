@@ -1,4 +1,4 @@
-The Bamboo plugin _Prometheus Exporter For Bamboo_ exposes Confluence JVM and application metrics for pull by [Prometheus](https://prometheus.io/).
+The Bamboo plugin _Prometheus Exporter For Bamboo_ exposes Bamboo JVM and application metrics for pull by [Prometheus](https://prometheus.io/).
 
 **Installation and upgrade:**
 
