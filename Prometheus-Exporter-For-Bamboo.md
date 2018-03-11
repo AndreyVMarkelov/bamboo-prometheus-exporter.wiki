@@ -157,10 +157,10 @@ jvm_memory_pool_bytes_init{pool="PS Old Gen",} 8.9653248E7
 ```
 **Examples:**
 1. JVM Threads
-<center><img src="conf-prom-1.png"/></center>
+<center><img src="bamboo_threads.png"/></center>
 
 2. Memory
-<center><img src="conf-prom-2.png"/></center>
+<center><img src="bamboo_memory.png"/></center>
 
-3. Login Count
-<center><img src="conf-prom-3.png"/></center>
+3. Success Builds
+<center><img src="bamboo_success.png"/></center>
