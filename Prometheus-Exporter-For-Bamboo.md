@@ -19,7 +19,7 @@ scrape_configs:
 ```
 
 Optionally you can configure secret token to allow access only by token. On _Bamboo administration_ locate and click _Prometheus Exporter Settings_. In opened window specify secret token. The scrape URL will be then: _<baseurl>/plugins/servlet/prometheus/metrics?token=secrettoken_. See, example:
-<center><img src="conf-settings.png"/></center>
+<center><img src="bamboo_conf.png"/></center>
 
 then prometheus.yml settings should looks like:
 ```
