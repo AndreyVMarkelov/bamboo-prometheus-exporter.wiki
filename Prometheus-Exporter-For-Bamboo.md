@@ -11,9 +11,9 @@ After plugin is successfully installed the following link can be used to expose 
 The _prometheus.yml_ settings looks like:
 ```
 scrape_configs:
-  - job_name: 'confluence'
+  - job_name: 'bamboo'
     scheme: https #change to http if don't you have https
-    metrics_path: '/<your_confluence_context_path>/plugins/servlet/prometheus/metrics'
+    metrics_path: '/<your_bamboo_context_path>/plugins/servlet/prometheus/metrics'
     static_configs:
       - targets: ['myhost:1990']
 ```
@@ -23,9 +23,9 @@ Optionally you can configure secret token to allow access only by token. On _Con
 
 then prometheus.yml settings should looks like:
 ```
-  - job_name: 'confluence'
+  - job_name: 'bamboo'
     scheme: https #change to http if don't you have https
-    metrics_path: '/<your_confluence_context_path>/plugins/servlet/prometheus/metrics'
+    metrics_path: '/<your_bamboo_context_path>/plugins/servlet/prometheus/metrics'
     params:
          token: ['1234567890'] # i'd reccomend use 128 symbol lenght long [A-Za-z0-9]
     static_configs:
