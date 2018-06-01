@@ -1,12 +1,12 @@
-The Bamboo plugin _Prometheus Exporter For Bamboo_ exposes Bamboo JVM and application metrics for pull by [Prometheus](https://prometheus.io/).
+The Bamboo plug-in _Prometheus Exporter For Bamboo_ exposes Bamboo JVM and application metrics for pull by [Prometheus](https://prometheus.io/).
 
-**Installation and upgrade:**
+### [Installation and upgrade:](#installation)
 
 Open Bamboo's plug-in manager, and in the Find new add-ons section search for _Prometheus Exporter For Bamboo_ and click Install. Alternatively, you can start from the Atlassian Marketplace page of [Prometheus Exporter For Bamboo](https://marketplace.atlassian.com/plugins/ru.andreymarkelov.atlas.plugins.prom-bamboo-exporter).
 
-**Usage:**
+### [Usage:](#usage)
 
-After plugin is successfully installed the following link can be used to expose metrics: _<baseurl>/plugins/servlet/prometheus/metrics_
+After plug-in is successfully installed the following link can be used to expose metrics: _<baseurl>/plugins/servlet/prometheus/metrics_
 
 The _prometheus.yml_ settings looks like:
 ```
@@ -32,7 +32,8 @@ then prometheus.yml settings should looks like:
       - targets: ['myhost:1990']
 ```
 
-**Metrics:**
+### [Metrics:](#metrics)
+
 ```
 # HELP jvm_buffer_pool_used_bytes Used bytes of a given JVM buffer pool.
 # TYPE jvm_buffer_pool_used_bytes gauge
@@ -155,7 +156,8 @@ jvm_memory_pool_bytes_init{pool="PS Eden Space",} 3.407872E7
 jvm_memory_pool_bytes_init{pool="PS Survivor Space",} 5242880.0
 jvm_memory_pool_bytes_init{pool="PS Old Gen",} 8.9653248E7
 ```
-**Examples:**
+### [Examples:](#examples)
+
 1. JVM Threads
 <center><img src="bamboo_threads.png"/></center>
 
